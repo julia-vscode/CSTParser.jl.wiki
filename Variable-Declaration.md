@@ -5,7 +5,7 @@ New variable bindings are introduced at the current namespace level by:
 * `module`/`baremodule` declarations.
 * `using`, `import` or `importall` calls.
 
-New sub-expression bindings are introduced by:
+New intra-expression bindings are introduced by:
 * Arguments of a `function`/`macro` declaration.
 * Parameterisations of a `function` or `DataType` declaration using the `where` syntax.
 * Iterators of a `for` loop or comprehension/generator.
